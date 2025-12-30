@@ -1,0 +1,49 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #1a1a2e;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #16213e;
+    padding-bottom: 20px;
+}
+
+h1 span { color: #e94560; }
+
+.status-badge {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+.disconnected { background-color: #555; color: #aaa; }
+.connected { background-color: #0f3460; color: #4cc9f0; }
+
+.card {
+    background-color: #16213e;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.reading {
+    font-size: 3em;
+    font-weight: bold;
+    color: #4cc9f0;
+    text-align: center;
+}
+
+.unit { font-size: 0.4em; color: #888; }
